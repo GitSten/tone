@@ -1,18 +1,10 @@
-# ThreadTone (Vercel-only MVP)
-All-in-one Next.js app. No external backend.
-- Upload an image
-- Click on the fabric
-- Serverless API computes closest shades (ΔE2000) from a demo palette
+# ThreadTone (Vercel-only, Polished UI)
+All-in-one Next.js app (no external backend). Upload > pick color > see closest matches.
+This version ships an improved, production-like UI.
 
 ## Dev
-```bash
-pnpm i   # or npm i
-pnpm dev
-```
+pnpm i && pnpm dev
 Open http://localhost:3000
 
 ## Deploy to Vercel
-- Import this repo
-- Framework auto-detect: Next.js
-- No env vars required
-- Deploy
+Import the repo → Framework: Next.js → Deploy.

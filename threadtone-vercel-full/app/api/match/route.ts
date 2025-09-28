@@ -26,13 +26,13 @@ function rgbToXyz([r,g,b]:RGB){
   const z = R*0.0193339 + G*0.1191920 + B*0.9503041;
   return [x,y,z];
 }
-function xyzToLab([x,y,z]:[number,number,number]):LAB{
+function xyzToLab([x,y,z]:[number,number,number]):[number,number,number]{
   const Xn=0.95047, Yn=1.00000, Zn=1.08883;
   const fx = f(x/Xn), fy = f(y/Yn), fz = f(z/Zn);
   return [116*fy - 16, 500*(fx-fy), 200*(fy-fz)];
   function f(t:number){ return t>Math.pow(6/29,3) ? Math.cbrt(t) : (t*(29/6)*(29/6)/3 + 4/29); }
 }
-function rgbToLab(rgb:RGB):LAB{ return xyzToLab(rgbToXyz(rgb) as [number,number,number]); }
+function rgbToLab(rgb:RGB):LAB{ return xyzToLab(rgbToXyz(rgb) as [number,number,number]) as LAB; }
 
 function deltaE2000(lab1:LAB, lab2:LAB){
   const [L1,a1,b1]=lab1, [L2,a2,b2]=lab2;

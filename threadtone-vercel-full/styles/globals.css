@@ -3,4 +3,8 @@
 @tailwind utilities;
 
 :root { color-scheme: light; }
-body { @apply bg-white text-gray-900; }
+body { @apply bg-gray-50 text-gray-900; }
+
+.btn { @apply inline-flex items-center gap-2 rounded-xl border px-4 py-2 text-sm font-medium shadow-sm hover:shadow transition; }
+.card { @apply rounded-2xl border bg-white p-4 shadow-sm; }
+.kbd { @apply rounded border bg-gray-100 px-1.5 py-0.5 text-xs; }
