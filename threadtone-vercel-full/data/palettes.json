@@ -1,0 +1,57 @@
+[
+  {
+    "brand": "Gütermann",
+    "line": "Sew-All",
+    "code": "448",
+    "name": "Beige Green",
+    "L": 75.0,
+    "a": -2.5,
+    "b": 14.0,
+    "hex": "#bebaa1",
+    "product_url": ""
+  },
+  {
+    "brand": "Gütermann",
+    "line": "Sew-All",
+    "code": "800",
+    "name": "Sand",
+    "L": 78.0,
+    "a": 0.0,
+    "b": 14.0,
+    "hex": "#c9c1a2",
+    "product_url": ""
+  },
+  {
+    "brand": "Coats",
+    "line": "Dual Duty",
+    "code": "8460",
+    "name": "Olive Beige",
+    "L": 73.0,
+    "a": -3.0,
+    "b": 12.0,
+    "hex": "#b6b092",
+    "product_url": ""
+  },
+  {
+    "brand": "DMC",
+    "line": "Stranded",
+    "code": "3023",
+    "name": "Brown Grey",
+    "L": 72.0,
+    "a": -2.0,
+    "b": 10.0,
+    "hex": "#b1ac97",
+    "product_url": ""
+  },
+  {
+    "brand": "Madeira",
+    "line": "Rayon 40",
+    "code": "1142",
+    "name": "Sandstone",
+    "L": 77.0,
+    "a": 0.0,
+    "b": 12.0,
+    "hex": "#c6c0a1",
+    "product_url": ""
+  }
+]
